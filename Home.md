@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the KEGScraper wiki!
 
 KEGScraper is a Python library for webscraping/using a bot for various services used by KEGS. It's split into various sub-modules for dealing with each different service.
