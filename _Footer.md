@@ -1,0 +1,1 @@
+> ⭐ Please star if kegscraper is useful for you! It's a pretty niche project
